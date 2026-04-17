@@ -1,0 +1,87 @@
+.footer {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-strong);
+  padding-top: 4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.logoImage {
+  max-width: 250px;
+  height: auto;
+  mix-blend-mode: var(--logo-blend-mode);
+}
+
+.desc {
+  color: var(--text-secondary);
+  max-width: 300px;
+}
+
+.title {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.links ul {
+  list-style: none;
+}
+
+.links li {
+  margin-bottom: 0.8rem;
+}
+
+.links a {
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: var(--accent-primary);
+}
+
+.contact p {
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.bottom {
+  background-color: var(--bg-primary);
+  padding: 1.5rem 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+
+  .desc {
+    margin: 0 auto;
+  }
+
+  .contact p {
+    justify-content: center;
+    text-align: center;
+  }
+}
