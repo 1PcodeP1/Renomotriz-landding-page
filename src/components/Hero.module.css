@@ -5,7 +5,7 @@
   align-items: center;
   overflow: hidden;
   /* Light gradient background to simulate a clean garage vibe */
-  background: 
+  background:
     radial-gradient(circle at 80% 20%, rgba(0, 0, 0, 0.05) 0%, transparent 40%),
     radial-gradient(circle at 20% 80%, rgba(0, 0, 0, 0.03) 0%, transparent 40%),
     url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat;
@@ -52,14 +52,14 @@
 .subtitle {
   font-size: 1.25rem;
   color: var(--text-secondary);
-  margin-bottom: 3rem;
+  margin-bottom: 1.5rem;
   max-width: 600px;
 }
 
 .ctaGroup {
   display: flex;
   gap: 1.5rem;
-  margin-bottom: 4rem;
+  margin-bottom: 2.5rem;
 }
 
 .stats {
@@ -103,19 +103,19 @@
     align-items: center;
     padding-top: 2rem;
   }
-  
+
   .subtitle {
     font-size: 1.1rem;
     padding: 0 1rem;
   }
-  
+
   .ctaGroup {
     flex-direction: column;
     width: 100%;
     max-width: 300px;
     margin-bottom: 2.5rem;
   }
-  
+
   .stats {
     flex-direction: column;
     width: 100%;
@@ -123,7 +123,7 @@
     padding-top: 2rem;
     gap: 1.5rem;
   }
-  
+
   .divider {
     display: none;
   }

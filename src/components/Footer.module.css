@@ -54,11 +54,29 @@
 }
 
 .contact p {
-  color: var(--text-secondary);
   margin-bottom: 0.8rem;
-  display: flex;
+}
+
+.contact a {
+  color: var(--text-secondary);
+  display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.8rem;
+  padding: 0.6rem 1rem;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.contact a:hover {
+  color: var(--accent-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-color: var(--accent-primary);
 }
 
 .bottom {
@@ -80,7 +98,7 @@
     margin: 0 auto;
   }
 
-  .contact p {
+  .contact p, .contact a {
     justify-content: center;
     text-align: center;
   }

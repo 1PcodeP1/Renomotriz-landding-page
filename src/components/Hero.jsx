@@ -1,6 +1,19 @@
+import { useEffect } from 'react';
+import { getCalApi } from '@calcom/embed-react';
 import styles from './Hero.module.css';
 
 const Hero = () => {
+  useEffect(() => {
+    (async function () {
+      const cal = await getCalApi();
+      cal("ui", { 
+        "styles": { "branding": { "brandColor": "#000000" } }, 
+        "hideEventTypeDetails": false, 
+        "layout": "month_view" 
+      });
+    })();
+  }, []);
+
   return (
     <section id="home" className={styles.hero}>
       <div className={styles.overlay}></div>
@@ -15,7 +28,14 @@ const Hero = () => {
           Expertos apasionados por mantener tu vehículo en estado impecable.
         </p>
         <div className={styles.ctaGroup}>
-          <a href="#contact" className="btn btn-primary pulse-hover">Reserva Ahora</a>
+          <button 
+            data-cal-namespace=""
+            data-cal-link="rick/15min" 
+            data-cal-config='{"layout":"month_view"}'
+            className="btn btn-primary pulse-hover"
+          >
+            Reserva Ahora
+          </button>
           <a href="#services" className="btn btn-outline">Descubrir Más</a>
         </div>
 
